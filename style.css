@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  overflow: hidden; /* Evita barras de scroll */
+  font-family: 'VT323', monospace;
+}
+
+/* El resto de tu CSS para scanlines y canvas déjalo igual */
+canvas {
+    filter: sepia(0.2) contrast(1.2) brightness(1.1); /* Toque de cámara vieja */
+}
+.scanlines {
+  /* Tu código de scanlines aquí */
+  z-index: 999; /* Asegura que las líneas estén encima de todo */
+  pointer-events: none;
+}
